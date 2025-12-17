@@ -1,0 +1,15 @@
+body {
+  background-color: lightblue; /* Sets the background color of the entire page */
+}
+
+h1 {
+  color: white;             /* Sets the text color to white */
+  text-align: center;       /* Centers the text horizontally */
+}
+
+p {
+  font-family: verdana;     /* Sets the font style */
+  font-size: 20px;          /* Sets the font size */
+  border: 2px solid blue;   /* Adds a 2-pixel solid blue border */
+  padding: 10px;            /* Adds space between the text and the border */
+}
